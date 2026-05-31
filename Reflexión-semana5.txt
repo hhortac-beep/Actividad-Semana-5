@@ -1,0 +1,3 @@
+Las API pueden ayudar a las comunidades a compartir información de manera organizada porque permiten que diferentes aplicaciones y sistemas se comuniquen entre sí. 
+Gracias a ellas, es posible enviar y recibir datos de forma rápida y estructurada. Por ejemplo, una comunidad podría utilizar una API para registrar informes ciudadanos, 
+compartir alertas de emergencia o publicar información.
